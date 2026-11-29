@@ -712,7 +712,7 @@ const SEARCH_PAGES = [
     { title: 'Монорельс «Стрела»', url: 'Монорельс_Стрела.html', tags: ['монорельс', 'стрела'], types: ['монорельс'], city: 'Москва', country: 'Россия' },
     { title: 'Канатная дорога Алматы', url: 'Almata-kd.html', tags: ['канатная', 'алматы'], types: ['монорельс'], city: 'Алма-Ата', country: 'Казахстан' },
     { title: 'Беспилотное такси', url: 'bespilot_auto_Yandex_toyata_prios.html', tags: ['беспилотное', 'такси', 'яндекс'], types: ['автобус'], city: 'Москва', country: 'Россия' },
-    { title: 'Беспилотная Москва 2024', url: 'bespilotm24.html', tags: ['метро', 'беспилотная'], types: ['метро'], city: 'Москва', country: 'Россия' },
+    { title: 'Москва 2024 №75371-75372 "Это беспилотный поезд"', url: 'MetroType_81-775-2_75371-75372.html', tags: ['метро', 'беспилотная'], types: ['метро'], city: 'Москва', country: 'Россия' },
     { title: 'Матрёшка', url: 'Matreshka.html', tags: ['автобус', 'матрёшка'], types: ['автобус'], city: 'Москва', country: 'Россия' },
     { title: 'Городской транспорт', url: 'city_transport.html', tags: ['город', 'транспорт'], types: ['автобус'], city: 'Москва', country: 'Россия' },
     { title: 'Музеи транспорта', url: 'Музеи_транспорта.html', tags: ['музей', 'транспорт'], types: ['музей'], city: 'Москва', country: 'Россия' },
