@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🎄 Новогодний Еж3 (№5840) — Музейный экспонат — ТЭПП</title>
-    <meta name="description" content="История Новогоднего поезда Еж3 (вагон №5840) в Московском метрополитене.">
+    <title>Новогодний Еж3 — ТЭПП</title>
     <link rel="icon" href="img/logo.png" type="image/png">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
@@ -15,14 +14,10 @@
         <div class="gradient-bg"></div>
     </div>
 
-    <!-- ================= ВЕРХНЯЯ ПАНЕЛЬ ================= -->
     <div class="top-nav">
         <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Меню">
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span>
         </button>
-
         <div class="top-nav-links" id="topNavLinks">
             <a href="База_подвижного_состава.html">База подвижного состава</a>
             <a href="Дополнительно.html">Дополнительно</a>
@@ -31,59 +26,49 @@
             <a href="help.html">Помощь</a>
             <a href="Форум.html">Форум</a>
         </div>
-        
         <button class="top-settings-btn" onclick="toggleSettings()" title="Настройки">⚙️</button>
     </div>
 
-    <!-- ================= ШАПКА ================= -->
     <header>
         <div class="header-container">
-            <div class="logo">
-                <h1>🎄 Новогодний Еж3 🎅</h1>
-                <p class="subtitle">Праздничное украшение столичной подземки</p>
-            </div>
+            <h1>Новогодний Еж3</h1>
+            <p class="subtitle">Праздничный состав Московского метрополитена</p>
             <nav>
                 <ul class="main-nav">
                     <li><a href="index.html">🏠 Главная</a></li>
                     <li><a href="Главная_метро.html">🚇 Метро</a></li>
                     <li><a href="Главная_Страница_Мосметро.html">🏙️ Мосметро</a></li>
+                    <li><a href="нг_метро.html">🎄 Новогодние поезда</a></li>
                     <li><a href="#about">О поезде</a></li>
-                    <li><a href="#history">История работы</a></li>
-                    <li><a href="#composition">Состав</a></li>
-                    <li><a href="#gallery">Облики</a></li>
+                    <li><a href="#history">История</a></li>
+                    <li><a href="#gallery">Фото</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <main>
-        <!-- Герой-секция -->
         <section id="about" class="hero">
             <div class="hero-content">
-                <h2>🎄 Новогодний Еж3</h2>
-                <p class="hero-text">В 1974 году состав начал работу в Мосметро. До 2016 года это был обычный состав, однако руководство ММ решило сделать новогодний ретро-поезд. После этого состав сделали новогодним.</p>
-                <p class="hero-text">Новогодний Еж3 — уникальный праздничный состав, который на протяжении восьми лет радовал пассажиров Московского метрополитена своим праздничным оформлением.</p>
+                <h2>Новогодний Еж3</h2>
+                <p class="hero-text">В 1974 году вагоны состава начали работу в Мосметро. До 2016 года это был обычный пассажирский состав, однако руководство метрополитена приняло решение сделать новогодний ретро-поезд. С 28 декабря 2016 года состав вышел на линии в праздничном оформлении.</p>
+                <p class="hero-text">Новогодний Еж3 — уникальный праздничный состав, который на протяжении восьми лет радовал пассажиров Московского метрополитена. В 2024 году состав был выведен из эксплуатации и поставлен на хранение.</p>
                 
                 <div class="stats-container">
                     <div class="stat-item">
-                        <div class="counter-number" id="ngYear">0</div>
-                        <div class="stat-label">год постройки вагона</div>
+                        <div class="counter-number" data-target="1974">0</div>
+                        <div class="stat-label">год постройки</div>
                     </div>
                     <div class="stat-item">
-                        <div class="counter-number" id="ngCars">0</div>
-                        <div class="stat-label">лет тематической работы</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="counter-number" id="ngYears">0</div>
-                        <div class="stat-label">лет работы</div>
+                        <div class="counter-number" data-target="8">0</div>
+                        <div class="stat-label">вагонов в составе</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Общая информация -->
         <section class="section-card">
-            <div class="card-header">
+            <div class="card-header" style="background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);">
                 <span class="card-icon">ℹ️</span>
                 <h2>Общая информация</h2>
             </div>
@@ -92,30 +77,28 @@
                     <thead><tr><th>Параметр</th><th>Значение</th></tr></thead>
                     <tbody>
                         <tr><td>Город</td><td>Москва 🇷🇺</td></tr>
-                        <tr><td>Депо/Парк</td><td>ТЧ-6 «Планерное» (ТЧ-16 «Митино»)</td></tr>
-                        <tr><td>Модель</td><td>Еж3</td></tr>
-                        <tr><td>Построен</td><td>1976</td></tr>
-                        <tr><td>Текущее состояние</td><td>Списан</td></tr>
+                        <tr><td>Депо/Парк</td><td>ТЧ-6 «Планерное»</td></tr>
+                        <tr><td>Модель</td><td>Еж3 / Ем-508Т</td></tr>
+                        <tr><td>Год постройки</td><td>1974–1976</td></tr>
+                                                <tr><td>Текущее состояние</td><td><span style="background-color: #E74C3C; color: #FFFFFF; padding: 3px 8px; border-radius: 4px; font-weight: bold; display: inline-block;">Списан</span></td></tr>
+                        <tr><td>Текущее местоположение</td><td>ТЧ-16 «Митино»</td></tr>
+                        <tr><td>Назначение</td><td>Пассажирский (ранее)</td></tr>
+                        <tr><td>Тематическое брендирование</td><td>28.12.2016 — 29.02.2024: «Новогодний поезд»</td></tr>
                     </tbody>
                 </table>
 
                 <div class="highlight-box" style="margin-top: 1.5rem;">
-                    <h3>Формирование тематического состава</h3>
-                    <p style="font-size: 1.3rem; text-align: center; font-weight: bold; margin-top: 0.5rem;">
+                    <h3>Составность</h3>
+                    <p style="font-size: 1.2rem; text-align: center; font-weight: bold; margin-top: 0.5rem;">
                         5840 — 6681 — 6689 — 6464 — 6870 — 6846 — 6456 — 5701
                     </p>
-                </div>
-
-                <div class="highlight-box" style="margin-top: 1rem; border-left-color: var(--accent-color);">
-                    <h3>Тематическое брендирование</h3>
-                    <p><strong>28.12.2016 — 29.02.2024:</strong> «Новогодний поезд»</p>
+                    <p style="text-align: center; color: var(--text-secondary); margin-top: 0.3rem;">8 вагонов</p>
                 </div>
             </div>
         </section>
 
-        <!-- История работы -->
         <section id="history" class="section-card">
-            <div class="card-header">
+            <div class="card-header" style="background: linear-gradient(135deg, #1A5276 0%, #2874A6 100%);">
                 <span class="card-icon">📜</span>
                 <h2>История работы</h2>
             </div>
@@ -125,7 +108,7 @@
                         <div class="timeline-date">11.2010</div>
                         <div class="timeline-content">
                             <h3>КВР ЗРЭПС</h3>
-                            <p>Вагон прошёл капитально-восстановительный ремонт.</p>
+                            <p>Состав прошёл капитально-восстановительный ремонт.</p>
                         </div>
                     </div>
                     <div class="timeline-item">
@@ -209,14 +192,14 @@
                         <div class="timeline-date">25.12.2023 — 29.02.2024</div>
                         <div class="timeline-content">
                             <h3>Таганско-Краснопресненская линия</h3>
-                            <p>Работал на Таганско-Краснопресненской линии. Последний выход на линию.</p>
+                            <p>Последний выход на линию.</p>
                         </div>
                     </div>
                     <div class="timeline-item">
-                        <div class="timeline-date">01.2024</div>
+                        <div class="timeline-date">01.07.2024</div>
                         <div class="timeline-content">
                             <h3>Перевод в Митино</h3>
-                            <p>Переведён в парк неэксплуатируемых вагонов, ожидающих исключение.</p>
+                            <p>Переведён в парк неэксплуатируемых вагонов.</p>
                         </div>
                     </div>
                     <div class="timeline-item">
@@ -230,121 +213,104 @@
             </div>
         </section>
 
-        <!-- Состав -->
-        <section id="composition" class="section-card">
-            <div class="card-header">
-                <span class="card-icon">🚆</span>
-                <h2>Формирование тематического состава</h2>
-            </div>
-            <div class="card-content">
-                <div class="highlight-box">
-                    <p style="font-size: 1.5rem; text-align: center; font-weight: bold;">
-                        5840 — 6681 — 6689 — 6464 — 6870 — 6846 — 6456 — 5701
-                    </p>
-                    <p style="text-align: center; color: var(--text-secondary); margin-top: 0.5rem;">8 вагонов</p>
-                </div>
-
-                <table style="margin-top: 1.5rem;">
-                    <thead><tr><th>Параметр</th><th>Значение</th></tr></thead>
-                    <tbody>
-                        <tr><td>Количество вагонов</td><td>8</td></tr>
-                        <tr><td>Модель</td><td>Еж3</td></tr>
-                        <tr><td>Депо</td><td>ТЧ-6 «Планерное»</td></tr>
-                        <tr><td>Год постройки</td><td>11.1974</td></tr>
-                        <tr><td>Назначение</td><td>Музейный</td></tr>
-                        <tr><td>Текущее состояние</td><td>Не эксплуатируется</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-
-        <!-- Галерея: облики -->
         <section id="gallery" class="section-card">
-            <div class="card-header">
+            <div class="card-header" style="background: linear-gradient(135deg, #3498DB 0%, #2980B9 100%);">
                 <span class="card-icon">📸</span>
-                <h2>Четыре облика состава</h2>
+                <h2>Фотогалерея</h2>
             </div>
             <div class="card-content">
-                <p class="card-description">Состав имел 4 оформления за время своей работы:</p>
+                <p class="card-description">Состав имел несколько оформлений за время своей работы:</p>
                 
-                <div class="photo-gallery">
+<div class="photo-gallery">
                     <div class="photo-card">
                         <div class="photo-thumb">
-                            <img src="img/нг_еж3_2016.jpg" alt="Первый облик 2016" onclick="openGalleryModal(this.src, 'Первый облик (2016)')" onerror="this.src='https://via.placeholder.com/600x400?text=Облик+2016'">
+                            <img src="https://transphoto.org/photo/09/80/20/980200.jpg" alt="Вагон №5840" onclick="openGalleryModal(this.src, 'Вагон №5840 (2016)')" onerror="this.src='https://via.placeholder.com/600x400?text=Фото+отсутствует'">
                         </div>
                         <div class="photo-info">
-                            <a href="#" class="photo-object">Первый облик (2016)</a>
-                            <p class="photo-desc">Новогодний Еж3.</p>
+                            <a href="#" target="_blank" rel="noopener" class="photo-object">Вагон №5701</a>
+                            <p class="photo-desc">
+                                <strong>📌 Станция «Таганская» (Кольцевая).</strong><br>
+                                Первый облик Новогоднего Еж3.
+                            </p>
                             <div class="photo-meta">
-                                <span class="photo-date">📅 2016</span>
-                                <span class="photo-author">📸 <a href="https://transphoto.org/photo/980200/">Никита Лапин</a></span>
+                                <span class="photo-date">📅 29 декабря 2016 г.</span>
+                                <span class="photo-author">📸 <a href="https://transphoto.org/photo/980200/" target="_blank" rel="noopener">Никита Лапин</a></span>
                             </div>
                         </div>
                     </div>
 
                     <div class="photo-card">
                         <div class="photo-thumb">
-                            <img src="img/нг_еж3_2022.jpg" alt="Второй облик 2022" onclick="openGalleryModal(this.src, 'Второй облик (2022)')" onerror="this.src='https://via.placeholder.com/600x400?text=Облик+2022'">
+                            <img src="https://transphoto.org/photo/15/73/74/1573745.jpg" alt="Вагон №6456" onclick="openGalleryModal(this.src, 'Вагон №6456 (2022)')" onerror="this.src='https://via.placeholder.com/600x400?text=Фото+отсутствует'">
                         </div>
                         <div class="photo-info">
-                            <a href="#" class="photo-object">Второй облик (2022)</a>
-                            <p class="photo-desc">Новогодний Еж3.</p>
+                            <a href="#" target="_blank" rel="noopener" class="photo-object">Вагон №5701</a>
+                            <p class="photo-desc">
+                                <strong>📌 Электродепо «Планерное» (ТЧ-6).</strong><br>
+                                Второй облик.
+                            </p>
                             <div class="photo-meta">
-                                <span class="photo-date">📅 2022</span>
-                                <span class="photo-author">📸 <a href="https://transphoto.org/photo/1573745/">Semilyakov</a></span>
+                                <span class="photo-date">📅 30 января 2022 г.</span>
+                                <span class="photo-author">📸 <a href="https://transphoto.org/photo/1573745/" target="_blank" rel="noopener">Semilyakov</a></span>
                             </div>
                         </div>
                     </div>
 
                     <div class="photo-card">
                         <div class="photo-thumb">
-                            <img src="img/нг_еж3_2023.jpg" alt="Третий облик 2023" onclick="openGalleryModal(this.src, 'Третий облик (2023)')" onerror="this.src='https://via.placeholder.com/600x400?text=Облик+2023'">
+                            <img src="https://transphoto.org/photo/17/03/06/1703060.jpg" alt="Вагон №5701" onclick="openGalleryModal(this.src, 'Вагон №5701 (2022)')" onerror="this.src='https://via.placeholder.com/600x400?text=Фото+отсутствует'">
                         </div>
                         <div class="photo-info">
-                            <a href="#" class="photo-object">Третий облик (2023)</a>
-                            <p class="photo-desc">Новогодний Еж3.</p>
+                            <a href="#" target="_blank" rel="noopener" class="photo-object">Вагон №5701</a>
+                            <p class="photo-desc">
+                                <strong>📌 Перегон «Текстильщики» — «Волгоградский проспект».</strong><br>
+                                Третий облик.
+                            </p>
                             <div class="photo-meta">
-                                <span class="photo-date">📅 2023</span>
-                                <span class="photo-author">📸 <a href="https://transphoto.org/photo/1703060/">товарищ андрей</a></span>
+                                <span class="photo-date">📅 28 декабря 2022 г.</span>
+                                <span class="photo-author">📸 <a href="https://transphoto.org/photo/1703060/" target="_blank" rel="noopener">товарищ андрей</a></span>
                             </div>
                         </div>
                     </div>
 
                     <div class="photo-card">
                         <div class="photo-thumb">
-                            <img src="img/нг_еж3_2024.jpg" alt="Последний облик 2024" onclick="openGalleryModal(this.src, 'Последний облик (2024)')" onerror="this.src='https://via.placeholder.com/600x400?text=Облик+2024'">
+                            <img src="https://transphoto.org/photo/18/81/99/1881995.jpg" alt="Вагон №5701" onclick="openGalleryModal(this.src, 'Вагон №5701 (2023)')" onerror="this.src='https://via.placeholder.com/600x400?text=Фото+отсутствует'">
                         </div>
                         <div class="photo-info">
-                            <a href="#" class="photo-object">Последний облик (2024)</a>
-                            <p class="photo-desc">Новогодний Еж3.</p>
+                            <a href="#" target="_blank" rel="noopener" class="photo-object">Вагон №5701</a>
+                            <p class="photo-desc">
+                                <strong>📌 Перегон «Волгоградский проспект» — «Текстильщики».</strong><br>
+                                Последний облик.
+                            </p>
                             <div class="photo-meta">
-                                <span class="photo-date">📅 2024</span>
-                                <span class="photo-author">📸 <a href="https://transphoto.org/photo/1881995/">rvrlv7217</a></span>
+                                <span class="photo-date">📅 30 декабря 2023 г.</span>
+                                <span class="photo-author">📸 <a href="https://transphoto.org/photo/1881995/" target="_blank" rel="noopener">rvrlv7217</a></span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Фото 5 -->
                     <div class="photo-card">
                         <div class="photo-thumb">
-                            <img src="img/Type_Ezh3_5701_ng_very_old.jpg" alt="Кабина вагона 0028" onclick="openGalleryModal(this.src, 'Кабина вагона №0028')" onerror="this.src='https://via.placeholder.com/600x400?text=Кабина+0028+Яуза'">
+                            <img src="img/Type_Ezh3_5701_ng_very_old.jpg" alt="Вагон №5701" onclick="openGalleryModal(this.src, 'Вагон №5701 (2026)')" onerror="this.src='https://via.placeholder.com/600x400?text=Еж3+2026'">
                         </div>
                         <div class="photo-info">
-                            <a href="#" class="photo-object">Еж3 в 2026 году</a>
-                            <p class="photo-desc">После выхода из эксплуатации располагается в депо митино.</p>
+                            <a href="#" class="photo-object">Вагон №5701</a>
+                            <p class="photo-desc">
+                                <strong>📌 ТЧ-16 «Митино».</strong><br>
+                                После выхода из эксплуатации.
+                            </p>
                             <div class="photo-meta">
-                                <span class="photo-date">📅 25 февраля 2026 года</span>
+                                <span class="photo-date">📅 25 февраля 2026 г.</span>
                                 <span class="photo-author">📸 <a href="https://t.me/vbfgynd" target="_blank" rel="noopener">Транспортник Москвы</a></span>
                             </div>
                         </div>
                     </div>
-
                 </div>
                 <p style="text-align: center; margin-top: 1.5rem; color: var(--text-secondary);">Нажмите на фото для увеличения</p>
             </div>
         </section>
 
-        <!-- Цитата -->
         <section class="quote-section">
             <div class="quote-container">
                 <p class="quote-text">«Новогодний Еж3 — это не просто поезд. Это праздник, который восемь лет дарил радость пассажирам Московского метрополитена. И даже после выхода из эксплуатации он остаётся частью истории».</p>
@@ -373,11 +339,12 @@
                 <div class="footer-contact">
                     <h4>Связь с нами</h4>
                     <p>📱 <a href="https://t.me/andreimetro1289" target="_blank" rel="noopener">Telegram</a></p>
+                    <p>💬 <a href="https://t.me/tepp_forum" target="_blank" rel="noopener">Форум</a></p>
+                    <p>🇷🇺 <a href="https://max.ru/join/1mEWNSevujx1vLc3jdV528CuDYhrJSoQbUtnAgVW4AQ" target="_blank" rel="noopener">Макс</a></p>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>© 2026 Транспортная Энциклопедия Постсоветского Пространства (ТЭПП)</p>
-                <p class="footer-note">Информация собрана из открытых источников и может быть изменена.</p>
             </div>
         </div>
     </footer>
@@ -393,42 +360,5 @@
 
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
     <script src="script.js" defer></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Счётчики
-            function animateCounters() {
-                const targets = { ngYear: 1976, ngCars: 8, ngYears: 49 };
-                let current = { ngYear: 0, ngCars: 0, ngYears: 0 };
-                const yearEl = document.getElementById('ngYear');
-                const carsEl = document.getElementById('ngCars');
-                const yearsEl = document.getElementById('ngYears');
-                if (!yearEl || !carsEl || !yearsEl) return;
-                
-                const interval = setInterval(function() {
-                    let allFinished = true;
-                    if (current.ngYear < targets.ngYear) {
-                        current.ngYear += Math.ceil(targets.ngYear / 50);
-                        if (current.ngYear > targets.ngYear) current.ngYear = targets.ngYear;
-                        yearEl.textContent = current.ngYear;
-                        allFinished = false;
-                    }
-                    if (current.ngCars < targets.ngCars) {
-                        current.ngCars += 1;
-                        if (current.ngCars > targets.ngCars) current.ngCars = targets.ngCars;
-                        carsEl.textContent = current.ngCars;
-                        allFinished = false;
-                    }
-                    if (current.ngYears < targets.ngYears) {
-                        current.ngYears += 1;
-                        if (current.ngYears > targets.ngYears) current.ngYears = targets.ngYears;
-                        yearsEl.textContent = current.ngYears;
-                        allFinished = false;
-                    }
-                    if (allFinished) clearInterval(interval);
-                }, 30);
-            }
-            animateCounters();
-        });
-    </script>
 </body>
 </html>
