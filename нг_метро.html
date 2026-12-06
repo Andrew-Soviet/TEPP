@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🎄 Новогодние поезда Московского метрополитена — ТЭПП</title>
+    <title>Новогоднее метро — ТЭПП</title>
     <link rel="icon" href="img/logo.png" type="image/png">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
@@ -14,14 +14,10 @@
         <div class="gradient-bg"></div>
     </div>
 
-    <!-- ================= ВЕРХНЯЯ ПАНЕЛЬ ================= -->
     <div class="top-nav">
         <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Меню">
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span>
         </button>
-
         <div class="top-nav-links" id="topNavLinks">
             <a href="База_подвижного_состава.html">База подвижного состава</a>
             <a href="Дополнительно.html">Дополнительно</a>
@@ -30,35 +26,30 @@
             <a href="help.html">Помощь</a>
             <a href="Форум.html">Форум</a>
         </div>
-        
         <button class="top-settings-btn" onclick="toggleSettings()" title="Настройки">⚙️</button>
     </div>
 
     <header>
         <div class="header-container">
-            <h1>🎄 Новогодние поезда Московского метро 🎅</h1>
+            <h1>Новогодние поезда Московского метро</h1>
             <p class="subtitle">Праздничное украшение столичной подземки</p>
             <nav>
                 <ul class="main-nav">
                     <li><a href="index.html">🏠 Главная</a></li>
                     <li><a href="Главная_метро.html">🚇 Метро</a></li>
                     <li><a href="Главная_Страница_Мосметро.html">🏙️ Мосметро</a></li>
-                    <li><a href="#about">О проекте</a></li>
-                    <li><a href="#history">История</a></li>
-                    <li><a href="#ng_train">Новогодние составы</a></li>
-                    <li><a href="#lines">Линии</a></li>
+                    <li><a href="#stations">Украшение станций</a></li>
+                    <li><a href="#ng_train">Новогодние поезда</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <main>
-        <!-- Герой-секция -->
-        <section id="about" class="hero">
+        <section class="hero">
             <div class="hero-content">
-                <h2>🎄 Новогодние поезда</h2>
-                <p class="hero-text">Первый новогодний состав вышел на линию в 2016 году, им стал новогодний Еж3. Проект работает с 2016 года по настоящее время.</p>
-                <p class="hero-text">Даже во время пандемии составы всё равно выходили на линию и радовали пассажиров. Выпуск новогодних поездов уже стал традицией, эта традиция будет долго жить.</p>
+                <h2>🎄 Новогоднее метро</h2>
+                <p class="hero-text">Каждый год Московский метрополитен превращается в сказочное место. В преддверии праздников украшаются не только вестибюли и станции, но и запускаются тематические новогодние поезда. Это стало доброй традицией, которая радует миллионы пассажиров.</p>
                 
                 <div class="stats-container">
                     <div class="stat-item">
@@ -77,212 +68,105 @@
             </div>
         </section>
 
-        <!-- О проекте -->
-        <section class="section-card">
-            <div class="card-header" style="background: linear-gradient(135deg, #C0392B 0%, #E74C3C 100%);">
-                <span class="card-icon">🎯</span>
-                <h2>О проекте</h2>
+        <section id="stations" class="section-card">
+            <div class="card-header" style="background: linear-gradient(135deg, #27AE60 0%, #2ECC71 100%);">
+                <span class="card-icon">🚉</span>
+                <h2>Украшение станций и наземный декор</h2>
             </div>
             <div class="card-content">
-                <p class="card-description">Новогодние составы — это праздничные поезда, которые выходят на линии Московского метрополитена в преддверии Нового года и радуют пассажиров своим оформлением.</p>
+                <p class="card-description">В преддверии Нового года Московский метрополитен традиционно преображается. Особое внимание уделяется как подземным вестибюлям и платформам, так и наземным объектам инфраструктуры.</p>
                 
-                <h3 style="margin: 1.5rem 0 1rem;">Участвовавшие составы</h3>
+                <h3 style="margin: 1.5rem 0 1rem; color: var(--accent-color);">Станция «Трубная»</h3>
+                <p style="margin-bottom: 1.5rem;">Одной из самых красивых и запоминающихся локаций уже несколько лет подряд становится станция «Трубная». Её центральный зал украшают масштабные конструкции: красные ажурные арки и подвесные новогодние игрушки, создающие ощущение настоящей зимней сказки.</p>
+                
+                <div class="photo-gallery" style="margin-bottom: 1.5rem;">
+                    <div class="photo-card">
+                        <div class="photo-thumb">
+                            <img src="img/MetroMoscow_stantion_Trybnaya_pfandrom_6-12-2026.JPG" alt="Станция Трубная" 
+                                 onclick="openGalleryModal(this.src, 'Станция «Трубная», новогоднее оформление')" 
+                                 onerror="this.src='https://via.placeholder.com/600x400?text=Фото+отсутствует'">
+                        </div>
+                        <div class="photo-info">
+                            <a href="#" class="photo-object">Станция «Трубная»</a>
+                            <p class="photo-desc">
+                                <strong>📌 Новогоднее оформление.</strong><br>
+                                Оформление зала станции.
+                            </p>
+                            <div class="photo-meta">
+                                <span class="photo-date">📅 6 декабря 2026 г.</span>
+                                <span class="photo-author">📸 <a href="pfandrom.html">pfandrom</a></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 1.5rem 0 1rem; color: var(--accent-color);">Наземный декор</h3>
+                <p style="margin-bottom: 1.5rem;">Помимо подземных станций, праздничная атмосфера создается и на поверхности. Так, у вестибюля станции метро «Проспект Вернадского» установлена светящаяся Новогодняя буква «М».</p>
+
+                <div class="photo-gallery" style="margin-bottom: 1.5rem;">
+                    <div class="photo-card">
+                        <div class="photo-thumb">
+                            <img src="img/MetroMoscow_stantion_PrVer_Transporthik_17-11-2026.JPG" alt="Новогодняя буква М" 
+                                 onclick="openGalleryModal(this.src, 'Новогодняя буква М у станции «Проспект Вернадского»')" 
+                                 onerror="this.src='https://via.placeholder.com/600x400?text=Фото+отсутствует'">
+                        </div>
+                        <div class="photo-info">
+                            <a href="#" class="photo-object">Новогодняя буква М</a>
+                            <p class="photo-desc">
+                                <strong>📌 Станция «Проспект Вернадского»</strong><br>
+                            </p>
+                            <div class="photo-meta">
+                                <span class="photo-date">📅 17 ноября 2026 г.</span>
+                                <span class="photo-author">📸 <a href="https://t.me/vbfgynd/3629">Транспортник Москвы</a></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="ng_train" class="section-card">
+            <div class="card-header" style="background: linear-gradient(135deg, #B9770E 0%, #D4AC0D 100%);">
+                <span class="card-icon">🎅</span>
+                <h2>Новогодние поезда и линии</h2>
+            </div>
+            <div class="card-content">
+                <p class="card-description">В 2026 году новогодние составы можно встретить на большинстве линий метро. Ниже представлена таблица распределения тематических поездов по линиям.</p>
+                
                 <table>
                     <thead>
                         <tr>
-                            <th>Состав</th>
-                            <th>Линия работы</th>
+                            <th>Линия</th>
+                            <th>Модель</th>
+                            <th>Номер</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td>🎄 Новогодний Русич 🎄</td><td>СокЛ (1)</td></tr>
-                        <tr><td>🎄 Новогодний 81-717 🎄</td><td>ЗЛ (2)</td></tr>
-                        <tr><td>🎄 Новогодний Русич 🎄</td><td>АПЛ (3)</td></tr>
-                        <tr><td>🎄 Новогодняя Москва 🎄</td><td>ФЛ (4)</td></tr>
-                        <tr><td>🎄 Новогодняя М20 🎄</td><td>КолЛ (5)</td></tr>
-                        <tr><td>🎄 Новогодняя Ока 🎄</td><td>КРЛ (6)</td></tr>
-                        <tr><td>🎄 Новогодний Еж3 (2016–2024) 🎄</td><td>ТКЛ (7)</td></tr>
-                        <tr><td>🎄 Новогодняя Москва (2025–?) 🎄</td><td>ТКЛ (7)</td></tr>
-                        <tr><td>🎄 Новогодняя Ока 🎄</td><td>КСЛ (8+8А)</td></tr>
-                        <tr><td>🎄 Новогодняя Ока 🎄</td><td>СТЛ (9)</td></tr>
-                        <tr><td>🎄 Новогодние трафы 🎄</td><td>ЛДЛ (10)</td></tr>
-                        <tr><td>🎄 Новогодняя М20 🎄</td><td>БКЛ (11)</td></tr>
-                        <tr><td>🎄 Новогодний Русич 🎄</td><td>БЛ (12)</td></tr>
-                        <tr><td>🕸 Отсутствует 🕸</td><td>НЛ, ТЛ (15, 16)</td></tr>
+                        <tr><td>🔴1 Сокольническая линия 🔴</td><td>«Москва-2019»</td><td>65***-65***</td></tr>
+                        <tr><td>🟢2 Замоскворецкая линия 🟢</td><td>«Москва-2026»</td><td><a href="MetroType_81-775.2_Moscow2026_75477-75478.html">75477-75478</a></td></tr>
+                        <tr><td>🔵3 Арбатско-Покровская линия 🔵</td><td><a href="MetroType_81-740.html">«Русич.4»</a></td><td><a href="MetroType_81-740-4_0206-0207.html">0206-0207</a></td></tr>
+                        <tr><td>🩵4 Филевская линия 🩵</td><td>«Москва.2»</td><td>65***-65***</td></tr>
+                        <tr><td>🟤5 Кольцевая линия 🟤</td><td>«Москва-2020»</td><td>75***-75***</td></tr>
+                        <tr><td>🟠6 Калужско-Рижская линия 🟠</td><td>«Москва-2020»</td><td>75***-75***</td></tr>
+                        <tr><td>🟣7 Таганско-Краснопересненская линия 🟣</td><td>«Москва»</td><td>65***-65***</td></tr>
+                        <tr><td>🟡8 Калининская линия 🟡</td><td>«Ока»</td><td>37***-37***</td></tr>
+                        <tr><td>🟡8А Солнцевская линия 🟡</td><td>«Ока»</td><td>37***-37***</td></tr>
+                        <tr><td>🔘9 Серпуховско-Тимерязевская линия 🔘</td><td>«Ока»</td><td><a href="MetroType_81-760_37161-37162.html">37161-37162</a></td></tr>
+                        <tr><td>🟢10 Люблинско-Дмитровская линия</td><td>——</td><td>——</td></tr>
+                        <tr><td>🩵11 Большая кольцевая линия 🩵</td><td>«Москва-2020»</td><td>75075-75076</td></tr>
+                        <tr><td>🩵12 Бутовская линия 🩵</td><td>«Русич»</td><td>0***-0***</td></tr>
+                        <tr><td>🩷15 Некрасовская линия 🩷</td><td>«Москва-2019»</td><td>65***-65***</td></tr>
+                        <tr><td>🟢16 Троицкая линия 🟢</td><td>«Москва-2024»</td><td>75???-75???</td></tr>
+                        <tr><td>⚫17 Рублево-Архангельская линия ⚫</td><td>——</td><td>——</td></tr>
                     </tbody>
                 </table>
             </div>
         </section>
 
-        <!-- История появления -->
-        <section id="history" class="section-card">
-            <div class="card-header" style="background: linear-gradient(135deg, #1A5276 0%, #2874A6 100%);">
-                <span class="card-icon">📜</span>
-                <h2>История появления</h2>
-            </div>
-            <div class="card-content">
-                <p class="card-description">Традиция выпуска новогодних поездов появляется в ТЧ-9 примерно в 2004 году.</p>
-                
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-date">~2004</div>
-                        <div class="timeline-content">
-                            <h3>Начало традиции</h3>
-                            <p>В ТЧ-9 начинают наряжать состав к Новому году. Изначально поезд наряжали в депо Фили: в начале «Е», затем «Русич» и сейчас «Москва».</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">2004–2015</div>
-                        <div class="timeline-content">
-                            <h3>Развитие традиции</h3>
-                            <p>Каждый год в депо наряжают состав, хоть не полноценно, но красиво. После украшения для работников проходило специальное мероприятие: поездка на составе без пассажиров, после возвращения состав выходил с пассажирами.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">2016</div>
-                        <div class="timeline-content">
-                            <h3>Первый официальный новогодний состав</h3>
-                            <p>Руководству понравилась такая креативность, позже появились новогодние составы. Первым стал новогодний Еж3.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">2016 — н.в.</div>
-                        <div class="timeline-content">
-                            <h3>Традиция продолжается</h3>
-                            <p>Даже во время пандемии составы всё равно выходили на линию и радовали пассажиров.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Новогодние составы -->
-        <section id="ng_train" class="section-card">
-            <div class="card-header" style="background: linear-gradient(135deg, #B9770E 0%, #D4AC0D 100%);">
-                <span class="card-icon">🎅</span>
-                <h2>Новогодние составы</h2>
-            </div>
-            <div class="card-content">
-                <p class="card-description">Выберите состав для подробной информации:</p>
-                
-                <div class="trains-grid">
-                    <div class="train-card">
-                        <h3>🎄 Е «Фили»</h3>
-                        <p class="route-number">2004</p>
-                        <p>Первый новогодний состав в депо Фили. Модель «Е».</p>
-                        <a href="нг_Фили_е_2004.html" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Перейти →</a>
-                    </div>
-                    
-                    <div class="train-card">
-                        <h3>🎄 Русич «Фили»</h3>
-                        <p class="route-number">2005</p>
-                        <p>Новогодний состав «Русич» в депо Фили.</p>
-                        <a href="нг_Фили_Скиф_2005.html" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Перейти →</a>
-                    </div>
-                    
-                    <div class="train-card">
-                        <h3>🎄 НГ Еж3</h3>
-                        <p class="route-number">2016–2024</p>
-                        <p>Легендарный новогодний Еж3, работавший на ТКЛ. Сохранён энтузиастами.</p>
-                        <a href="ng_Ezh3.html" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Перейти →</a>
-                    </div>
-                    
-                    <div class="train-card">
-                        <h3>🎄 Еж3-путеизмеритель</h3>
-                        <p class="route-number">2026</p>
-                        <p>Новогодний путеизмеритель на базе Еж3.</p>
-                        <a href="Еж3-путеизмеритель.html" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Перейти →</a>
-                    </div>
-                    
-                    <div class="train-card">
-                        <h3>🎄 НГ 81-717/714</h3>
-                        <p class="route-number">2025–?</p>
-                        <p>Новогодний состав модели 81-717/714.</p>
-                        <a href="НГ_номер.html" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Перейти →</a>
-                    </div>
-                    
-                    <div class="train-card">
-                        <h3>🎄 НГ трафы 81-717/714</h3>
-                        <p class="route-number">2025–?</p>
-                        <p>Новогодние трафаретные составы 81-717/714.</p>
-                        <a href="Моссаб_трафы.html" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Перейти →</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Линии -->
-        <section id="lines" class="section-card">
-            <div class="card-header" style="background: linear-gradient(135deg, #7D3C98 0%, #A569BD 100%);">
-                <span class="card-icon">🚇</span>
-                <h2>Линии с новогодними составами</h2>
-            </div>
-            <div class="card-content">
-                <div class="features-grid" style="grid-template-columns: repeat(3, 1fr);">
-                    <div class="feature-item">
-                        <h3>Сокольническая (1)</h3>
-                        <p>Новогодний Русич</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Замоскворецкая (2)</h3>
-                        <p>Новогодний 81-717</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Арбатско-Покровская (3)</h3>
-                        <p>Новогодний Русич</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Филёвская (4)</h3>
-                        <p>Новогодняя Москва</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Кольцевая (5)</h3>
-                        <p>Новогодняя М20</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Калужско-Рижская (6)</h3>
-                        <p>Новогодняя Ока</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Таганско-Краснопресненская (7)</h3>
-                        <p>Новогодний Еж3 (2016–2024), Новогодняя Москва (2025–?)</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Калининская (8+8А)</h3>
-                        <p>Новогодняя Ока</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Серпуховско-Тимирязевская (9)</h3>
-                        <p>Новогодняя Ока</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Люблинско-Дмитровская (10)</h3>
-                        <p>Новогодние трафы</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Большая кольцевая (11)</h3>
-                        <p>Новогодняя М20</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Бутовская (12)</h3>
-                        <p>Новогодний Русич</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Некрасовская (15)</h3>
-                        <p>🕸 Отсутствует</p>
-                    </div>
-                    <div class="feature-item">
-                        <h3>Троицкая (16)</h3>
-                        <p>🕸 Отсутствует</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Цитата -->
         <section class="quote-section">
             <div class="quote-container">
-                <p class="quote-text">«Новогодние поезда — это не просто транспорт. Это праздник, который каждый год дарит радость миллионам пассажиров Московского метрополитена».</p>
+                <p class="quote-text">«Новогодние поезда и украшенные станции — это не просто транспорт. Это праздник, который каждый год дарит радость миллионам пассажиров Московского метрополитена».</p>
                 <p class="quote-author">— Транспортная энциклопедия постсоветского пространства</p>
             </div>
         </section>
@@ -302,28 +186,34 @@
                         <li><a href="index.html">Главная страница</a></li>
                         <li><a href="Главная_метро.html">Метрополитены</a></li>
                         <li><a href="Главная_Страница_Мосметро.html">Московский метрополитен</a></li>
-                        <li><a href="ng_Ezh3.html">Новогодний Еж3</a></li>
                     </ul>
                 </div>
                 <div class="footer-contact">
                     <h4>Связь с нами</h4>
                     <p>📱 <a href="https://t.me/andreimetro1289" target="_blank" rel="noopener">Telegram</a></p>
+                    <p>💬 <a href="https://t.me/tepp_forum" target="_blank" rel="noopener">Форум</a></p>
+                    <p>🇷🇺 <a href="https://max.ru/join/1mEWNSevujx1vLc3jdV528CuDYhrJSoQbUtnAgVW4AQ" target="_blank" rel="noopener">Макс</a></p>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>© 2026 Транспортная Энциклопедия Постсоветского Пространства (ТЭПП)</p>
-                <p class="footer-note">Информация собрана из открытых источников и может быть изменена.</p>
             </div>
         </div>
     </footer>
 
     <div class="scroll-top">↑</div>
 
+    <div class="modal" id="galleryModal" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <span class="modal-close" id="galleryModalClose">&times;</span>
+            <div id="galleryModalContent"></div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
     <script src="script.js" defer></script>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
-            // Счётчики
             function animateCounters() {
                 const targets = { ngStartYear: 2016, ngLines: 14, ngTrainsCount: 8 };
                 let current = { ngStartYear: 0, ngLines: 0, ngTrainsCount: 0 };
